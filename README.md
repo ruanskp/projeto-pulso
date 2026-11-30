@@ -1,5 +1,7 @@
 # Pulso
 
+[![Pulso CI](https://github.com/ruanskp/projeto-pulso/actions/workflows/ci.yml/badge.svg)](https://github.com/ruanskp/projeto-pulso/actions/workflows/ci.yml)
+
 **Aplicativo Android de monitoramento e diagnóstico para entender o que está acontecendo com o celular.** O Pulso reúne leituras de hardware, investiga sinais de lentidão e ajuda a liberar espaço encontrando fotos idênticas.
 
 Feito por **Ruan Dev** como projeto de estágio. A interface é em português e as análises rodam no próprio aparelho.
