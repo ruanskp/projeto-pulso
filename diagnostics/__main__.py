@@ -29,6 +29,7 @@ def storage_warning(storage):
 
 
 def analyze(report):
+    """Valida o JSON exportado e resume os alertas para uso no terminal ou no Docker."""
     if not isinstance(report, dict) or type(report.get("schema_version")) is not int or report["schema_version"] != 1:
         raise ValueError("Versão de relatório incompatível")
     stamp = report["captured_at"]

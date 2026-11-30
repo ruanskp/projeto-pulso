@@ -55,6 +55,7 @@ private fun Capacity?.asJson(): Any = this?.let {
     JSONObject().put("total_bytes", it.totalBytes).put("available_bytes", it.availableBytes)
 } ?: JSONObject.NULL
 
+// Reúne as leituras do Android em uma captura usada pelo painel e pelo relatório JSON.
 internal fun collectHardware(context: Context): Snapshot {
     val memory = context.getSystemService(ActivityManager::class.java)?.let { manager ->
         ActivityManager.MemoryInfo().also(manager::getMemoryInfo)

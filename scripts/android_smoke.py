@@ -26,7 +26,8 @@ def main():
         if adb("get-state") != "device":
             parser.exit(1, "ADB não encontrou um dispositivo autorizado.\n")
         adb("install", "-r", os.fspath(args.apk))
-        result = adb("shell", "am", "start", "-S", "-W", "-n", f"{app}/.MainActivity")
+        # Start with a fresh task even if the system file picker was open.
+        result = adb("shell", "am", "start", "-S", "-W", "-f", "0x10008000", "-n", f"{app}/.MainActivity")
         if "Status: ok" not in result:
             parser.exit(1, f"A atividade não iniciou: {result}\n")
         ui_path = f"/data/local/tmp/pulso-smoke-{uuid4().hex}.xml"

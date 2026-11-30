@@ -11,6 +11,7 @@ internal enum class Status(val label: String) {
 
 internal data class Finding(val id: String, val status: Status, val message: String)
 
+// Aplica critérios de triagem às leituras e registra quais dados estavam indisponíveis.
 internal fun diagnose(
     lowMemory: Boolean?,
     storage: Capacity?,
