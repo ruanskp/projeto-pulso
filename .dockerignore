@@ -1,0 +1,6 @@
+**
+!Dockerfile
+!diagnostics/
+!diagnostics/*.py
+!tests/
+!tests/*.py

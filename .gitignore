@@ -1,0 +1,15 @@
+.gradle/
+.kotlin/
+.idea/
+.vscode/
+**/build/
+local.properties
+*.iml
+__pycache__/
+.venv/
+reports/
+pulso-*.json
+*.apk
+*.jks
+*.keystore
+/inst_user_settings.tmp
