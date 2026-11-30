@@ -61,7 +61,7 @@ internal fun collectHardware(context: Context): Snapshot {
     }
     val storage = runCatching { StatFs(context.filesDir.absolutePath) }.getOrNull()
     val battery = context.registerReceiver(
-        null, IntentFilter(Intent.ACTION_BATTERY_CHANGED), Context.RECEIVER_EXPORTED
+        null, IntentFilter(Intent.ACTION_BATTERY_CHANGED)
     )?.takeUnless { it.hasExtra(BatteryManager.EXTRA_PRESENT) &&
         !it.getBooleanExtra(BatteryManager.EXTRA_PRESENT, false) }
     val level = battery?.getIntExtra(BatteryManager.EXTRA_LEVEL, -1)
